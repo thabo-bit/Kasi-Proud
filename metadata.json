@@ -1,0 +1,6 @@
+{
+  "name": "Kasi Proud",
+  "description": "South African township-born streetwear label — From Dust To Drip. Explore heavyweight tees, hoodies, tracksuits, and headwear.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
